@@ -1,0 +1,42 @@
+{
+    "model_name": null,
+    "model_root": null,
+    "output_dir": null,
+    "data_stream": null,
+    "num_gpus": null,
+    "bottleneck_dim": null,
+    "temperature_start": null,
+    "temperature_end": null,
+    "vcc_weight": null,
+    "output_kd_weight": null,
+    "output_kd_temperature": null,
+    "kd_chunk_size": null,
+    "language_mode": null,
+    "lora_rank": null,
+    "lora_alpha": null,
+    "dtype": null,
+    "training": {
+        "init_epochs": null,
+        "epochs": null,
+        "per_device_batch_size": null,
+        "gradient_accumulation_steps": null,
+        "learning_rate": null,
+        "betas": null,
+        "eps": null,
+        "weight_decay": null,
+        "lr_scheduler": null,
+        "warmup_ratio": null,
+        "gradient_checkpointing": null,
+        "deepspeed": {
+            "zero_optimization": {
+                "stage": null,
+                "overlap_comm": null,
+                "contiguous_gradients": null,
+                "reduce_bucket_size": null,
+                "stage3_prefetch_bucket_size": null
+            },
+            "gradient_clipping": null,
+            "zero_allow_untested_optimizer": null
+        }
+    }
+}
