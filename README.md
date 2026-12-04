@@ -67,7 +67,7 @@ In the manuscript's expanded **20-step** comparison, UNIFIER improves final-step
 
 ## Code release
 
-Codex adapted the core UNIFIER algorithm from the original research code for this initial release. This version includes Vision Representation Expansion (VRE) and Vision Consistency Constraint (VCC). We have not yet tested the full training pipeline and will continue to update this repository.
+We organized this initial release from the original project code with the assistance of codex. This version includes Vision Representation Expansion (VRE) and Vision Consistency Constraint (VCC). We have not yet tested the full training pipeline and will continue to update this repository.
 
 ### Roadmap
 
