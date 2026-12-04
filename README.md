@@ -71,7 +71,7 @@ Codex adapted the core UNIFIER algorithm from the original research code for thi
 
 ### Roadmap
 
-- [x] Release the core UNIFIER algorithm.
+- [x] Release the core UNIFIER algorithm. (2026-12-04)
 - [ ] Add data preprocessing.
 - [ ] Add API-based model evaluation and local rule-based scoring.
 - [ ] Add FlashAttention support.
